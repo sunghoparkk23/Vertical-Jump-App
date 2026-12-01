@@ -1,0 +1,15 @@
+{
+  "name": "점프 기록 트래커",
+  "short_name": "점프기록",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#ff5a1f",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/889/889455.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
